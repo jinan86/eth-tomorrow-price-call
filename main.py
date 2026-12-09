@@ -9,7 +9,7 @@ invalidation price. Deterministic, stdlib only, no network.
 import os
 
 ENTRY = (
-    "ETH falls tomorrow as it breaks the December 8 low of $1,407 "
+    "ETH falls tomorrow as it breaks the 24-hour low of $1,407 "
     "after sliding 14% in a week. "
     "Wrong if ETH closes above $1,467."
 )
